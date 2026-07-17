@@ -34,5 +34,5 @@ Compared to state-of-the-art image-only models, OmniKeratoconusNet significantly
 
 1. Clone this repository:
 ```bash
-git clone [https://github.com/YourUsername/OmniKeratoconusNet.git](https://github.com/YourUsername/OmniKeratoconusNet.git)
+git clone [https://github.com/zhz0202/OmniKeratoconusNet.git](https://github.com/zhz0202/OmniKeratoconusNet.git)
 cd OmniKeratoconusNet
