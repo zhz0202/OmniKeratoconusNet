@@ -1,0 +1,4 @@
+Diagnostic Stage,Specificity,Sensitivity,AUC
+0_NORMAL,100.00%,81.25%,0.98
+1_LATENT,81.82%,100.00%,0.93
+2_SEVERE,100.00%,82.35%,1.00
